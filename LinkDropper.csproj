@@ -14,5 +14,11 @@
     -->
     <TrimMode Condition="'$(Configuration)' == 'Release'">full</TrimMode>
     <TrimMode Condition="'$(Configuration)' != 'Release'">partial</TrimMode>
+    <!--
+      Embed managed assemblies into the APK so `adb install` works without
+      Fast Deployment (which requires deploying via Visual Studio).
+    -->
+    <EmbedAssembliesIntoApk>true</EmbedAssembliesIntoApk>
+    <AndroidUseFastDeployment>false</AndroidUseFastDeployment>
   </PropertyGroup>
 </Project>
