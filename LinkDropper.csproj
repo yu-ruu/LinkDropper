@@ -9,9 +9,10 @@
     <ApplicationVersion>1</ApplicationVersion>
     <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
     <!--
-      Enables trim analyzers and full trimming during Release mode.
+      Enables trim analyzers and full trimming during Release mode only.
       To learn more, see: https://learn.microsoft.com/dotnet/core/deploying/trimming/trimming-options#trimming-granularity
     -->
-    <TrimMode>full</TrimMode>
+    <TrimMode Condition="'$(Configuration)' == 'Release'">full</TrimMode>
+    <TrimMode Condition="'$(Configuration)' != 'Release'">partial</TrimMode>
   </PropertyGroup>
 </Project>
