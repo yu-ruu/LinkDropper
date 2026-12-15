@@ -22,7 +22,7 @@ public sealed class LinkSinkActivity : Activity
     private void HandleIncomingIntent(Intent? intent)
     {
         string? url = intent?.DataString;
-        Logger.Debug($"intent?.DataString: ${url ?? "null"}");
+        Logger.Debug($"intent?.DataString: {url ?? "null"}");
         // SettingsStore settingsStore = new(this);
         // AppSettings settings = settingsStore.Load();
 

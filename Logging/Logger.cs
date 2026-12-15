@@ -58,7 +58,7 @@ public static partial class Logger
 
         try
         {
-            string output = $"[{DateTime.Now:MM/dd HH:mm:ss}] {level}: {msg}";
+            string output = $"[{DateTime.Now:MM/dd HH:mm:ss} {level}] {msg}";
             File.AppendAllText(path, $"\n{output}");
         }
         catch (Exception ex)

@@ -15,7 +15,7 @@ public static class AppConfig
     public static string AppId { get; private set; } = string.Empty;
 
     /// <summary>
-    /// /data/user/0/com.companyname.LinkDropper/Logging/Log.txt
+    /// /data/user/0/com.companyname.LinkDropper/files/Logging/Log.txt
     /// App-private internal storage log file:
     /// <c>context.FilesDir/Logging/Log.txt</c> (no special Android permission required).
     /// Set by <see cref="Initialize"/>; empty until then.

@@ -11,7 +11,7 @@ adb logcat "$(basename "$PWD"):D" "*:S"
 /*
 dotnet publish -c Debug /p:AndroidKeyStore=false \
 && adb install -r ./bin/Debug/net10.0-android/publish/com.companyname.$(basename "$PWD")-Signed.apk \
-&& adb shell run-as com.companyname.LinkDropper cat files/block.log
+&& adb shell run-as com.companyname.LinkDropper cat files/Logging/Log.txt
 */
 
 [Activity(Label = "@string/app_name", MainLauncher = true)]
