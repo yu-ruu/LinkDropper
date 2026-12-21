@@ -21,6 +21,8 @@ public static partial class Logger
     {
         BeforeAppend();
 
+        // Android.Util.Log output - use explicit tag for logcat filtering
+        // e.g.: adb logcat "LinkDropper:D" "*:S"
         switch (level)
         {
             case LogLevel.Debug: Android.Util.Log.Debug(tag, msg); break;
