@@ -1,5 +1,6 @@
 using Android.Content;
 using LinkDropper.Logging;
+using LinkDropper.Settings;
 
 namespace LinkDropper.Handlers;
 
@@ -21,8 +22,9 @@ public sealed class LinkSinkActivity : Activity
 
     private void HandleIncomingIntent(Intent? intent)
     {
+        AppConfig.Initialize(this);
         string? url = intent?.DataString;
-        Logger.Debug($"intent?.DataString: {url ?? "null"}");
+        Logger.Debug($"url: {url ?? "null"}");
         // SettingsStore settingsStore = new(this);
         // AppSettings settings = settingsStore.Load();
 
