@@ -25,26 +25,7 @@ public sealed class LinkSinkActivity : Activity
         AppConfig.Initialize(this);
         string? url = intent?.DataString;
         Logger.Debug($"url: {url ?? "null"}");
-        // SettingsStore settingsStore = new(this);
-        // AppSettings settings = settingsStore.Load();
-
-        // if (settings.Enabled)
-        // {
-        //     BlockedUrlEntry? match = UrlMatcher.FindMatch(url, settings.BlockedUrls);
-        //     if (match is not null)
-        //     {
-        //         Logger.Debug($"BLOCKED pattern={match.Pattern}; url={url ?? "(empty)"}");
-        //     }
-        //     else
-        //     {
-        //         Logger.Debug($"IGNORED url={url ?? "(empty)"}");
-        //     }
-        // }
-        // else
-        // {
-        //     Logger.Debug($"DISABLED url={url ?? "(empty)"}");
-        // }
-
+        
         FinishAndRemoveTask();
     }
 }

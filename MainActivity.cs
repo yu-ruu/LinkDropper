@@ -8,6 +8,7 @@ namespace LinkDropper;
 
 adb logcat "$(basename "$PWD"):D" "*:S"
 */
+
 /*
 dotnet publish -c Debug /p:AndroidKeyStore=false \
 && adb install -r ./bin/Debug/net10.0-android/publish/com.companyname.$(basename "$PWD")-Signed.apk \
